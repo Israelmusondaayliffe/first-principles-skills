@@ -1,48 +1,202 @@
-# first-principles-skills
+# First Principles
 
-Six small skills for working with an AI assistant. Each skill is one plain text file, `SKILL.md`, with a short header and instructions. There is no plugin, no script and no setup. You use one skill at a time, when it fits your task.
+Eight small skills that make an AI agent reason from first principles,
+grade its evidence, and say the result plainly. They work in Claude
+Code and Codex as a plugin, and any skill also works pasted into an
+ordinary chat.
 
-They were written for a House of Curiosity workshop, "Using AI From First Principles". The idea behind them: go back to the goal, the facts you have, the limits you face and the assumptions you are making before you choose a method, and check what the AI produced rather than trusting how it sounds.
+Each skill is one plain text file, `skills/<name>/SKILL.md`. Nothing
+runs at install time, nothing calls the network, and no other plugin
+is needed. Read the files before you install them, as you should with
+any skill from the internet.
 
-## The skills
+## Install
 
-| Skill | What it does |
-| --- | --- |
-| [first-principles](first-principles/SKILL.md) | Checks the goal, facts, limits and assumptions before proposing the smallest useful approach. Keeps an existing approach when it already fits. |
-| [de-clever](de-clever/SKILL.md) | Makes prose that is fancier than it needs to be plain, while keeping meaning, voice and real uncertainty. |
-| [english](english/SKILL.md) | Explains technical or specialist material for a capable adult with no background, keeping the details that affect action. |
-| [metric-drop](metric-drop/SKILL.md) | Checks the measure, the data and the comparison before investigating why a number changed. Separates possible explanations from established causes. |
-| [act-engineer](act-engineer/SKILL.md) | Shapes a clear idea into work someone can start: smallest real version, dependencies, what done looks like. |
-| [progress](progress/SKILL.md) | Arranges work into small, checkable steps so progress is easier to see and continue. Status reports describe only work that exists. |
+**Claude Code.** In a session, run:
 
-Each file also says when not to use the skill.
+```
+/plugin marketplace add Israelmusondaayliffe/first-principles-skills
+/plugin install first-principles@first-principles
+```
 
-## Two ways to use a skill
+On Claude Code 2.1.275 or later, one line does both:
 
-**Paste it into the current chat.** Open the skill file, copy the whole thing including the header, paste it into your conversation, then add your material and say what you want done. This supplies instructions for that chat only. Nothing is installed, and the AI may still miss an instruction, so check the result. A short way to start:
+```
+/plugin install first-principles --marketplace Israelmusondaayliffe/first-principles-skills
+```
+
+From a terminal, the same steps are `claude plugin marketplace add
+Israelmusondaayliffe/first-principles-skills` and `claude plugin install
+first-principles@first-principles`. Start a new session afterwards.
+Skills appear as `/first-principles:<skill>`, for example
+`/first-principles:metric-drop`.
+
+**Codex.** From a terminal, run:
+
+```
+codex plugin marketplace add Israelmusondaayliffe/first-principles-skills
+codex plugin add first-principles@first-principles
+```
+
+Then start a new Codex session. `codex plugin list` should show
+`first-principles@first-principles` as installed and enabled.
+
+**Any other chat.** Open a skill file, copy all of it including the
+header, and paste it above your request:
 
 ```
 Follow the skill below for this task. Task: [what I want done, on
 what material, for whom]. Material follows the skill.
 
-[paste the whole skill file here]
+[paste the whole SKILL.md here]
 
-[paste or attach the material here]
+[paste the material here]
 ```
 
-**Install it.** Some apps store skills and load one when a task matches its description. These routes were checked against the public documentation at the time of writing. Availability depends on your plan, workspace and app version, so read the current documentation and try the skill in a fresh chat before relying on it.
+## How to use it
 
-- ChatGPT: on an eligible account, open Plugins in the sidebar, then Skills, then Create, then Upload from your computer. [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt/)
-- Claude: make a ZIP that contains one skill folder at its root with `SKILL.md` inside, upload it under Customize, then Skills, and enable it. [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
-- Codex: put the folder at `.agents/skills/<name>/SKILL.md` inside a project, or at `~/.agents/skills/<name>/SKILL.md` for your user. [Build skills](https://learn.chatgpt.com/docs/build-skills)
+Ask in your own words. The agent picks a skill when your request
+matches its description. If you are not sure which skill fits, name
+the router (`/first-principles:first-principles-router` in Claude
+Code, or "use the first-principles-router skill" in Codex). It picks
+one skill, says why in its first line, and follows it. It never runs
+several skills in a row on its own, and no skill creates files,
+tickets or messages. Skills propose; you act.
 
-The files follow the open [Agent Skills specification](https://agentskills.io/specification). Their headers were checked with a format validator. The instructions were checked by running each skill by hand on a real input. Native installation and automatic loading were not tested on every app, and a valid file does not guarantee that a given app will load it for a given task.
+| Skill | Use it when |
+| --- | --- |
+| first-principles | You doubt the goal, the plan or its assumptions, or work keeps failing. |
+| de-clever | Your own writing is fancier than it needs to be. |
+| plain-english | Someone without the background needs to understand specialist material. |
+| metric-drop | A number moved and you want to know what can be established about why. |
+| act-engineer | The goal is clear and you need work someone can start. |
+| progress | Work has drifted, or you need a status, catch-up or handoff. |
+| encode-lesson | The same mistake has happened again and you want it fixed for good. |
+| first-principles-router | You are not sure which of the above fits. |
 
-Before installing any skill from the internet, including these, read the file first.
+## The five evidence grades
 
-## Attribution
+Every answer from every skill ends with an Evidence block. Each claim
+the answer rests on gets one grade:
 
-The instructions in these six files were written independently for the workshop. The high-level ideas behind them draw on a collected list of command names whose original author could not be identified. No text was copied from that list or from any other skill collection. If you know the origin of that list, an issue on this repository would be welcome.
+| Grade | Means |
+| --- | --- |
+| Direct | A source that was read, or the user, states it. The source is named. |
+| Supported | Several separate pieces point the same way. They are named. |
+| Inferred | The agent's own reasoning. The chain is shown. |
+| Speculative | A guess that other explanations fit as well. |
+| Unknown | Not supplied or not found. Where the agent looked is said. |
+
+Three rules go with them. At least one Unknown is named, or the agent
+says nothing material is unknown. Words like "because" are only used
+for Direct or Supported claims. A check the agent proposes is not
+evidence until it has run.
+
+## Before and after
+
+These are short, made-up examples to show the change each skill makes.
+"Before" is a typical unguided answer; "after" is the same request
+with the skill.
+
+**first-principles.** Request: "Three sprints on a caching layer and
+pages are still slow. Help me finish the cache."
+
+- Before: "Here are five ways to improve your cache hit rate..."
+- After: "Three attempts share one premise: the slowness is in data
+  fetching. That has not been measured. Before more cache work, time
+  one slow page end to end. If most of the time is spent elsewhere,
+  the cache can be dropped." Evidence: three failed attempts, Direct
+  (you said so). Where the time goes, Unknown (no profile supplied).
+
+**de-clever.** Request: "Make this plain: 'We leverage cutting-edge
+synergies to empower stakeholders on their transformation journey.'"
+
+- Before: "We use advanced collaboration to help stakeholders
+  transform."
+- After: "We help clients change how their teams work." Plus one
+  question: "Which clients and what change? The original does not
+  say, so I could not keep a specific claim." Evidence: the meaning
+  of "synergies" here, Unknown.
+
+**plain-english.** Request: "Explain this to my dad: 'certificate has
+expired'."
+
+- Before: "The SSL/TLS certificate's validity period has lapsed, so
+  the chain of trust fails."
+- After: "Websites carry an ID card that proves they are who they
+  say. This site's card is out of date, so the browser cannot confirm
+  it is the real site. Do not type a password there. Usually the site
+  owner has to renew it; sometimes the computer's clock is wrong, so
+  check the date first." Evidence: which of the two it is, Unknown.
+
+**metric-drop.** Request: "Sign-ups fell 40% overnight. Why?"
+
+- Before: "Likely causes include a competitor launch, seasonality or
+  a pricing change."
+- After: first checks that the sign-up count and the comparison day
+  are measured the same way, and whether a tracking release went out
+  that night. Then three ranked explanations, each with a test: "If
+  the new form broke tracking, then server-side sign-ups will be
+  flat." Evidence: no cause is graded Direct until the others are
+  ruled out.
+
+**act-engineer.** Request: "I want to launch a paid newsletter."
+
+- Before: a twelve-item launch plan with branding, SEO and a growth
+  strategy.
+- After: the smallest real version (one paid post to ten people you
+  know), three vertical pieces in order with what blocks each, which
+  steps are one-way (taking money), and a "Not yet specified" list
+  (price, frequency) instead of guesses.
+
+**progress.** Request: "Where does the website rebuild stand?"
+
+- Before: "Good progress overall. The team is close to launch."
+- After: what exists and can be checked (four of seven pages live on
+  staging), what is blocked and on whom (copy for pricing, waiting on
+  you), and the one next step. An earlier note said "forms done";
+  that was rechecked and the contact form still fails, so it is
+  listed as a gap, not a pass.
+
+**encode-lesson.** Request: "You used American spelling again. Third
+time this week."
+
+- Before: "Sorry, I will use British spelling from now on."
+- After: states the mistake and its three instances, then proposes
+  the strongest fix first: set the spell-check language in the
+  project's settings (a setup change), with a rule in the project
+  instructions only if that is not possible. Shows that the fix
+  would have caught an earlier instance, and waits for your yes
+  before changing anything.
+
+**first-principles-router.** Request: "Simplify this contract so my
+client signs it faster."
+
+- Before: rewrites the contract clauses.
+- After: "Using: plain-english, because legal text is explained, never
+  rewritten." Then a plain summary of what the client would agree to,
+  with the original clauses unchanged.
+
+## What is in this repository
+
+- `skills/`: the eight skills, each with `agents/openai.yaml` for Codex.
+- `.claude-plugin/`: the Claude Code plugin and marketplace files.
+- `plugin.json` and `.agents/plugins/marketplace.json`: the Codex
+  plugin and marketplace files.
+- `evals/router-cases.md`: test requests with the skill the router
+  should pick, and `evals/results.md`: what was tested and how.
+- `SCOPE.md`: what the plugin will and will not grow into.
+- `NOTICE.md`: credits and licenses.
+
+## Credits
+
+The six original skills were written by Israel Ayliffe for a House of
+Curiosity workshop, "Using AI From First Principles". Version 1.0.0
+renamed `english` to `plain-english`, added the router and
+encode-lesson, and adapted methods from pstack by Lauren Tan and from
+Matt Pocock's skills, both MIT licensed. The methods were rewritten,
+not copied. [NOTICE.md](NOTICE.md) lists what came from where and
+carries both license notices.
 
 ## License
 
