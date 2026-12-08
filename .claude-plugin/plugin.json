@@ -1,0 +1,13 @@
+{
+  "name": "first-principles",
+  "version": "1.0.0",
+  "description": "Eight small skills that make an agent reason from first principles, grade its evidence in five grades, and say the result plainly.",
+  "author": {
+    "name": "Israel Ayliffe",
+    "url": "https://github.com/Israelmusondaayliffe"
+  },
+  "homepage": "https://github.com/Israelmusondaayliffe/first-principles-skills",
+  "repository": "https://github.com/Israelmusondaayliffe/first-principles-skills",
+  "license": "MIT",
+  "keywords": ["first-principles", "evidence", "reasoning", "plain-language", "skills"]
+}

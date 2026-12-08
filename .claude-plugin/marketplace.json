@@ -1,0 +1,17 @@
+{
+  "name": "first-principles",
+  "owner": {
+    "name": "Israel Ayliffe",
+    "url": "https://github.com/Israelmusondaayliffe"
+  },
+  "description": "The First Principles plugin: eight small skills for reasoning from first principles, grading evidence and saying it plainly.",
+  "plugins": [
+    {
+      "name": "first-principles",
+      "source": "./",
+      "description": "Eight small skills that make an agent reason from first principles, grade its evidence in five grades, and say the result plainly.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
