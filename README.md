@@ -25,9 +25,14 @@ On Claude Code 2.1.275 or later, one line does both:
 /plugin install first-principles --marketplace Israelmusondaayliffe/first-principles-skills
 ```
 
-From a terminal, the same steps are `claude plugin marketplace add
-Israelmusondaayliffe/first-principles-skills` and `claude plugin install
-first-principles@first-principles`. Start a new session afterwards.
+From a terminal, the same steps are:
+
+```
+claude plugin marketplace add Israelmusondaayliffe/first-principles-skills
+claude plugin install first-principles@first-principles
+```
+
+Start a new session afterwards.
 Skills appear as `/first-principles:<skill>`, for example
 `/first-principles:metric-drop`.
 
@@ -41,8 +46,15 @@ codex plugin add first-principles@first-principles
 Then start a new Codex session. `codex plugin list` should show
 `first-principles@first-principles` as installed and enabled.
 
-**Any other chat.** Open a skill file, copy all of it including the
-header, and paste it above your request:
+To update later, run `claude plugin marketplace update first-principles`
+or `codex plugin marketplace upgrade`. To remove it, run
+`claude plugin uninstall first-principles@first-principles` or
+`codex plugin remove first-principles@first-principles`.
+
+**Any other chat.** Open a skill file on GitHub at
+https://github.com/Israelmusondaayliffe/first-principles-skills/tree/main/skills,
+copy all of it, including the `---` block of name and description at
+the top, and paste it above your request:
 
 ```
 Follow the skill below for this task. Task: [what I want done, on

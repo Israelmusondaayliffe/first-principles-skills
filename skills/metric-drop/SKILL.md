@@ -54,6 +54,8 @@ End with an Evidence block. Grade each claim:
 - Unknown: what was not supplied or not checked. Say what.
 
 Name at least one Unknown, or say that nothing material is unknown.
+Use "because" or "the reason is" only for Direct or Supported
+claims. A check you propose is not evidence until it has run.
 A cause is never Direct until a check has ruled out the others.
 
 Stay within the task the user set. This skill grants no permission
