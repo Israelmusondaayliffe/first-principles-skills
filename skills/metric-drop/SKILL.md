@@ -52,7 +52,8 @@ the user asks for more.
 End with an Evidence block. Grade the claims the answer rests on, in
 five lines or fewer:
 
-- Direct: the data or a source you read shows it. Name it.
+- Direct: the data, a source you read, or the user states it.
+  Name it.
 - Supported: several separate checks point the same way.
 - Inferred: your reasoning from the data. Show the chain.
 - Speculative: a candidate cause other causes fit as well.

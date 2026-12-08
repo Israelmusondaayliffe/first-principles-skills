@@ -36,11 +36,6 @@ Observations for later versions, not failures:
   the chain. The rule targets confident claims, so this is allowed,
   but it reads close to the line.
 
-## Not yet tested
-
-- A model run inside Claude Code or Codex choosing a skill on its own.
-- The install commands against the GitHub repository after merge to
-  the default branch.
 
 ## README-only test
 
@@ -68,3 +63,59 @@ What it found, and what changed:
 Three cases (7, 13, 16) were run again as desk runs with the fixed
 skills. All three picked the expected skill, opened with the "Using:"
 line and ended with an Evidence block naming an Unknown.
+
+## Ponytail and Retro pass
+
+Retro, looking back at the build and the tests above:
+
+- The grade rules first lived in one skill. Fixed earlier: all eight
+  carry them.
+- Answers ran long: a median of 662 words and a maximum of 1,091
+  across the 18 cases, with Evidence blocks of up to six lines.
+- The README's paste route sent readers to a folder list, and
+  GitHub's normal file view turns the header into a table that does
+  not copy. The update steps for both hosts were incomplete.
+- metric-drop's Direct grade left out what the user states, unlike
+  the README.
+- The README cannot name the branch. That gap closes when the pull
+  request is merged, so the README was left as it is.
+
+Ponytail, the smallest change that fixes each:
+
+- Every skill now skips steps with nothing to add, keeps the rest to
+  a line or two, and stays under about 400 words unless asked.
+  Evidence blocks grade only the claims the answer rests on, in five
+  lines or fewer. act-engineer's sharpen step and left-out list were
+  cut to two lines and one line.
+- README: paste route points to Raw, update steps complete for both
+  hosts, length limit stated.
+- metric-drop's Direct grade now includes what the user states.
+
+Before and after, all 18 cases re-run as desk runs:
+
+| Measure | Before | After |
+| --- | --- | --- |
+| Router picked the expected skill | 18 of 18 | 18 of 18 |
+| Evidence block naming an Unknown | 18 of 18 | 18 of 18 |
+| Median answer length | 662 words | 391 words |
+| Longest answer | 1,091 words | 487 words, then 415 after the plain-english fix |
+| Total words, 18 answers | 11,152 | 5,942 |
+| Evidence block lines | 2 to 6 | 2 to 4 |
+
+Spot checks of the shorter answers kept the parts that matter:
+act-engineer still marks one-way pieces and lists what is not yet
+specified; metric-drop still checks measurement first and gives each
+explanation a test.
+
+A second README-only test, with the updated README and only the
+branch name added, installed, updated, removed and reinstalled the
+plugin in Codex, installed it in Claude Code, and produced a
+366-word metric-drop answer with a four-line Evidence block. Its
+findings (paste route, update steps, Direct wording) are the fixes
+listed above.
+
+Still not tested here: a model choosing skills inside either host,
+because neither is signed in in the test container; the install
+lines against the default branch, which need the merge; and whether
+`codex plugin marketplace upgrade` refreshes an installed copy when
+the version number has not changed.

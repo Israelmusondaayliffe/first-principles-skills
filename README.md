@@ -46,15 +46,20 @@ codex plugin add first-principles@first-principles
 Then start a new Codex session. `codex plugin list` should show
 `first-principles@first-principles` as installed and enabled.
 
-To update later, run `claude plugin marketplace update first-principles`
-or `codex plugin marketplace upgrade`. To remove it, run
-`claude plugin uninstall first-principles@first-principles` or
-`codex plugin remove first-principles@first-principles`.
+To update later in Claude Code, run `claude plugin marketplace update
+first-principles`, then `claude plugin update
+first-principles@first-principles`. In Codex, run `codex plugin
+marketplace upgrade first-principles`. To remove it, run `claude
+plugin uninstall first-principles@first-principles` or `codex plugin
+remove first-principles@first-principles`.
 
-**Any other chat.** Open a skill file on GitHub at
+**Any other chat.** On GitHub, open
 https://github.com/Israelmusondaayliffe/first-principles-skills/tree/main/skills,
-copy all of it, including the `---` block of name and description at
-the top, and paste it above your request:
+then the skill's folder, then `SKILL.md`. Press Raw (or the copy
+button) so that you copy the plain text, including the `---` block of
+name and description at the top. GitHub's normal view shows that block
+as a table, which does not copy correctly. Paste it above your
+request:
 
 ```
 Follow the skill below for this task. Task: [what I want done, on
@@ -99,7 +104,8 @@ lines or fewer. Each claim the answer rests on gets one grade:
 | Speculative | A guess that other explanations fit as well. |
 | Unknown | Not supplied or not found. Where the agent looked is said. |
 
-Three rules go with them. At least one Unknown is named, or the agent
+Answers stay under about 400 words unless you ask for more. Three
+rules go with the grades. At least one Unknown is named, or the agent
 says nothing material is unknown. Words like "because" are only used
 for Direct or Supported claims. A check the agent proposes is not
 evidence until it has run.

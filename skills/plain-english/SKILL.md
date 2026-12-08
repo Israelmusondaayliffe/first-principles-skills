@@ -32,8 +32,10 @@ add one short question that checks understanding, with its answer
 after it. Do not do this unless asked, and keep nothing between
 sessions.
 
-Keep the explanation shorter than the original where you can, and
-never add background the reader does not need to act.
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more. Add no background the reader does not need
+to act.
 
 ## Evidence
 
