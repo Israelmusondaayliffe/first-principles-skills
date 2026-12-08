@@ -43,9 +43,14 @@ are done.
 
 Say "cannot tell from this" when that is the honest answer.
 
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more.
+
 ## Evidence
 
-End with an Evidence block. Grade each claim:
+End with an Evidence block. Grade the claims the answer rests on, in
+five lines or fewer:
 
 - Direct: the data or a source you read shows it. Name it.
 - Supported: several separate checks point the same way.

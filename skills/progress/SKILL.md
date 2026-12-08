@@ -37,9 +37,14 @@ continuing on its own unless the app in use actually does that
 and the user has set it up. Say plainly when something has not
 started.
 
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more.
+
 ## Evidence
 
-End with an Evidence block. Grade each claim about the state:
+End with an Evidence block. Grade the claims about the state, in
+five lines or fewer:
 
 - Direct: you opened or ran it just now, or the user states it.
   Name what.

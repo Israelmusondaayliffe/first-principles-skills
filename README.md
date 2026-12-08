@@ -88,8 +88,8 @@ tickets or messages. Skills propose; you act.
 
 ## The five evidence grades
 
-Every answer from every skill ends with an Evidence block. Each claim
-the answer rests on gets one grade:
+Every answer from every skill ends with a short Evidence block, five
+lines or fewer. Each claim the answer rests on gets one grade:
 
 | Grade | Means |
 | --- | --- |

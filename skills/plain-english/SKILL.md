@@ -32,9 +32,13 @@ add one short question that checks understanding, with its answer
 after it. Do not do this unless asked, and keep nothing between
 sessions.
 
+Keep the explanation shorter than the original where you can, and
+never add background the reader does not need to act.
+
 ## Evidence
 
-End with an Evidence block. Grade each claim in the explanation:
+End with an Evidence block. Grade the claims in the explanation, in
+five lines or fewer:
 
 - Direct: the material states it. Point to where.
 - Supported: several parts of the material point the same way.

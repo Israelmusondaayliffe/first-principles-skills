@@ -36,9 +36,14 @@ and happened more than once.
 Propose the change and stop. Do not edit, install, commit or write
 anything until the user says yes to that specific change.
 
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more.
+
 ## Evidence
 
-End with an Evidence block. Grade each claim:
+End with an Evidence block. Grade the claims the answer rests on, in
+five lines or fewer:
 
 - Direct: you can point to the instance or the check's output.
 - Supported: several instances point the same way.

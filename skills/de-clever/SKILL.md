@@ -31,12 +31,13 @@ Keep, and these override every rule above:
 - Code, quotations, exact prompts, legal or contractual wording.
 - The writer's deliberate choices, even unusual ones.
 
-Return the rewrite, then a short list of what you changed and
-anything you left because changing it would lose meaning.
+Return the rewrite, then at most five short lines on what you
+changed and anything you left because changing it would lose meaning.
 
 ## Evidence
 
-End with an Evidence block. Grade each claim about the text:
+End with an Evidence block. Grade the claims about the text, in five
+lines or fewer:
 
 - Direct: the text itself shows it. Quote the words.
 - Supported: several places in the text point the same way.

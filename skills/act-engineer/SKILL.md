@@ -10,10 +10,9 @@ Turn intent into a piece of work someone can start.
 Work from the idea and material the user gives you. Where you have
 to assume, say so.
 
-If the idea is thin, sharpen it first: say what a top professional
-would do here that was not asked for, what raw material they would
-start from, and what check outside you and the user would show the
-result is right. Leave choices that belong to the user open.
+If the idea is thin, first say in two lines what a top professional
+would add here and what outside check would show the result is
+right. Leave choices that belong to the user open.
 
 1. Restate the idea as an outcome: what will exist or be different
    when this is done, and for whom.
@@ -31,7 +30,7 @@ result is right. Leave choices that belong to the user open.
    pieces need the user's yes. Say which pieces the AI can produce
    and which need a decision or action from the user. Do not assign
    work to other people unless the user has said who they are.
-6. Name what is deliberately left out of this version and why.
+6. Name in one line what is deliberately left out of this version.
 7. List anything you cannot yet state precisely under "Not yet
    specified" instead of guessing it into a piece.
 
@@ -39,9 +38,14 @@ Do not give time or effort estimates unless the user supplies the
 basis for them. Do not add features the outcome does not need.
 Do not create tickets, issues or files; describe them.
 
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more.
+
 ## Evidence
 
-End with an Evidence block. Grade each claim the plan rests on:
+End with an Evidence block. Grade the claims the plan rests on, in
+five lines or fewer:
 
 - Direct: the user or a source you read states it. Name it.
 - Supported: several separate pieces point the same way.
