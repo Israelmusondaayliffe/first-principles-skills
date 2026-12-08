@@ -1,0 +1,3 @@
+interface:
+  display_name: "Metric Drop"
+  short_description: "Check the measurement before explaining a number"
