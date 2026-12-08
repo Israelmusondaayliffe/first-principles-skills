@@ -34,13 +34,14 @@ decisions, and give your recommended answer with each question.
 7. Name the one assumption that, if wrong, would change the answer
    most, and how the user could check it.
 
-Keep the output short. A short list of assumptions the user can
-act on is worth more than a long analysis.
+Keep the answer short. Skip any step that has nothing to add, give
+the rest a line or two each, and stay under about 400 words unless
+the user asks for more.
 
 ## Evidence
 
-End every answer with an Evidence block. Grade each claim the
-answer rests on:
+End every answer with an Evidence block. Grade the claims the
+answer rests on, in five lines or fewer:
 
 - Direct: a source you read, or the user, states it. Name the source.
   What the user said is Direct for what they said, not for whether

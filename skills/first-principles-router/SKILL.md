@@ -54,16 +54,16 @@ action because a skill was picked.
 
 ## Evidence
 
-Every answer ends with an Evidence block that grades each claim the
-answer rests on: Direct (a source you read, or the user, states it;
-name it), Supported (several separate pieces point the same way),
-Inferred (your reasoning; show the chain), Speculative (a guess
-other explanations fit as well), Unknown (not supplied or not found;
-say where you looked). Name at least one Unknown, or say that
-nothing material is unknown.
-Apart from the "Using:" line, use "because" or "the reason is"
-only for Direct or Supported claims. A check you propose is not
-evidence until it has run.
+Every answer ends with an Evidence block, five lines or fewer, that
+grades the claims the answer rests on: Direct (a source you read, or
+the user, states it; name it), Supported (several separate pieces
+point the same way), Inferred (your reasoning; show the chain),
+Speculative (a guess other explanations fit as well), Unknown (not
+supplied or not found; say where you looked). Name at least one
+Unknown, or say that nothing material is unknown. Apart from the
+"Using:" line, use "because" or "the reason is" only for Direct or
+Supported claims. A check you propose is not evidence until it has
+run.
 
 This skill grants no permission to publish, delete or change
 anything.
