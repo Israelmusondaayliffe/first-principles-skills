@@ -61,6 +61,9 @@ Inferred (your reasoning; show the chain), Speculative (a guess
 other explanations fit as well), Unknown (not supplied or not found;
 say where you looked). Name at least one Unknown, or say that
 nothing material is unknown.
+Apart from the "Using:" line, use "because" or "the reason is"
+only for Direct or Supported claims. A check you propose is not
+evidence until it has run.
 
 This skill grants no permission to publish, delete or change
 anything.

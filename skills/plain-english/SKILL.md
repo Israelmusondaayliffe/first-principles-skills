@@ -43,6 +43,8 @@ End with an Evidence block. Grade each claim in the explanation:
 - Unknown: what the material does not say and the reader may need.
 
 Name at least one Unknown, or say that nothing material is unknown.
+Use "because" or "the reason is" only for Direct or Supported
+claims. A check you propose is not evidence until it has run.
 Label any example or analogy you added as yours, not the source's.
 
 Stay within the material the user gave you. This skill grants no

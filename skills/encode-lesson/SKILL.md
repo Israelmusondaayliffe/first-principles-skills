@@ -48,6 +48,8 @@ End with an Evidence block. Grade each claim:
   Say where you looked.
 
 Name at least one Unknown, or say that nothing material is unknown.
+Use "because" or "the reason is" only for Direct or Supported
+claims. A check you propose is not evidence until it has run.
 
 Stay within the task the user set. This skill grants no permission
 to change files, settings, rules or tools.

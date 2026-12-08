@@ -46,6 +46,8 @@ End with an Evidence block. Grade each claim about the text:
   a term is required by the reader's field.
 
 Name at least one Unknown, or say that nothing material is unknown.
+Use "because" or "the reason is" only for Direct or Supported
+claims. A check you propose is not evidence until it has run.
 
 Stay within the text the user gave you. This skill grants no
 permission to publish or replace the original.
