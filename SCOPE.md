@@ -35,3 +35,11 @@ Add one only when all three hold:
    `evals/router-cases.md`, and a before-and-after in the README.
 
 Otherwise, improve an existing skill or leave it out.
+
+## Releasing a change
+
+Raise the version number in all three manifests on every change to a
+skill: `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`
+and `plugin.json`. Claude Code only refreshes an installed copy when
+the version changes; without it, `claude plugin update` reports the
+plugin as already up to date and keeps the old files.

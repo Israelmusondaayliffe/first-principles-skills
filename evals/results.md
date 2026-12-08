@@ -114,8 +114,20 @@ plugin in Codex, installed it in Claude Code, and produced a
 findings (paste route, update steps, Direct wording) are the fixes
 listed above.
 
+## After merge to main
+
+Run on 2026-12-08 against the default branch, each in an empty config
+folder, with Claude Code 2.1.339 and Codex CLI 0.174.0.
+
+| Check | Result |
+| --- | --- |
+| README's Codex commands | Installed and enabled, 1.0.0; Codex shows all eight skills to the model. |
+| README's Claude Code terminal commands | Installed and enabled, 1.0.0, eight skills. |
+| One-line Claude Code install (`--marketplace`) | Installed and enabled, 1.0.0. |
+| Codex update with no version change | `codex plugin marketplace upgrade first-principles` refreshed the installed files. |
+| Claude Code update with no version change | Kept the old files and reported "already at the latest version". With the version raised to 1.0.1, the update installed the new files. Recorded as a release rule in SCOPE.md. |
+
 Still not tested here: a model choosing skills inside either host,
-because neither is signed in in the test container; the install
-lines against the default branch, which need the merge; and whether
-`codex plugin marketplace upgrade` refreshes an installed copy when
-the version number has not changed.
+because neither is signed in in the test container. The two pinned
+source links in NOTICE.md could not be opened from the test
+container, which is limited to this repository.
