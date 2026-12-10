@@ -160,3 +160,21 @@ eight First Principles skills, installed that day, were listed by name
 only (45 of the 115 were). With names alone the model answered most
 requests directly. The plugin cannot change that order; the README now
 says how to work with it.
+
+## Retest, 2026-12-09 (version 1.0.1)
+
+The same requests, in fresh sessions, with both apps signed in and
+the plugin installed only for the test.
+
+| App | Expected skill loaded | Notes |
+| --- | --- | --- |
+| Codex | 15 of 18 | All three misses went to the author's own strategy, writing and handoff skills. |
+| Claude Code | 7 of 18 | Both requests not run before now pass: the router chose metric-drop for the churn request, and the no-fit request was answered with no skill. |
+
+In Claude Code the listing showed descriptions for the four skills
+used in the first round (first-principles, the router, metric-drop,
+plain-english) and names only for the four never used (act-engineer,
+de-clever, encode-lesson, progress). Requests for a skill with a
+description loaded it 6 times in 9; requests for a name-only skill
+loaded it 0 times in 8. That matches the listing rule above: the
+skills become visible to Claude Code as they get used.
