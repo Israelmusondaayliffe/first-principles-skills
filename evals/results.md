@@ -152,3 +152,11 @@ and points to naming the skill or the router.
 
 Not run in Claude Code: the second router request and the no-fit
 request.
+
+Why Claude Code picked so few: its skill listing on that Mac held 115
+skills, over the default budget of 1% of the context window. Claude
+Code then drops the descriptions of the least-used skills, and all
+eight First Principles skills, installed that day, were listed by name
+only (45 of the 115 were). With names alone the model answered most
+requests directly. The plugin cannot change that order; the README now
+says how to work with it.

@@ -83,6 +83,14 @@ one skill, says why in its first line, and follows it. It never runs
 several skills in a row on its own, and no skill creates files,
 tickets or messages. Skills propose; you act.
 
+Claude Code caps the list of skills the model sees at 1% of its
+context window by default. When many skills are installed and the list
+is full, it drops the descriptions of the skills used least, so a
+newly installed plugin's skills can show by name only. In the 2026-12-09
+test all eight were listed that way, and Claude Code seldom picked
+them on its own. Name the skill or the router, or raise the
+`skillListingBudgetFraction` setting (for example to 0.02).
+
 | Skill | Use it when |
 | --- | --- |
 | first-principles | You doubt the goal, the plan or its assumptions, or work keeps failing. |
