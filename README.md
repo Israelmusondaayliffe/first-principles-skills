@@ -72,8 +72,11 @@ what material, for whom]. Material follows the skill.
 
 ## How to use it
 
-Ask in your own words. The agent picks a skill when your request
-matches its description. If you are not sure which skill fits, name
+Ask in your own words. The agent may pick a skill when your request
+matches its description, but that varies by app and by what else is
+installed: in the tests in `evals/results.md`, Codex picked the
+matching skill far more often than Claude Code, which often answered
+simple asks without loading one. To be sure, name the skill, or name
 the router (`/first-principles:first-principles-router` in Claude
 Code, or "use the first-principles-router skill" in Codex). It picks
 one skill, says why in its first line, and follows it. It never runs

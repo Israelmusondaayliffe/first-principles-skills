@@ -131,3 +131,24 @@ Still not tested here: a model choosing skills inside either host,
 because neither is signed in in the test container. The two pinned
 source links in NOTICE.md could not be opened from the test
 container, which is limited to this repository.
+
+## Live skill choice, 2026-12-09
+
+Version 1.0.0 installed from the README in Claude Code 2.1.318 (desktop
+app, signed in) and Codex CLI 0.174.0 (signed in) on one Mac that also
+had the author's own skill plugins installed. Each request from
+`router-cases.md` (some with material added) ran in a fresh session,
+and the skill files each session loaded were read from its transcript.
+
+| App | Expected First Principles skill loaded | Other outcomes |
+| --- | --- | --- |
+| Codex | 14 of 18 (both router requests and the no-fit request included) | 4 went to the author's own writing, explanation and handoff skills |
+| Claude Code | 4 of 16 (first-principles, metric-drop twice, router) | 8 answered with no skill, 3 used the author's own skills, 1 chose plain-english for the user's own paragraph |
+
+Two changes in 1.0.1 follow from this. plain-english's description now
+says it is not for the user's own writing, which is de-clever's job.
+The README no longer says the agent always picks a skill on its own,
+and points to naming the skill or the router.
+
+Not run in Claude Code: the second router request and the no-fit
+request.

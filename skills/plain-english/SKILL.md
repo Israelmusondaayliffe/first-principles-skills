@@ -1,6 +1,6 @@
 ---
 name: plain-english
-description: "Explain technical or specialist material in plain English for a capable adult with no background, keeping facts, rules and depth. Use for plain-English versions of specs, clauses, errors, reports or code behaviour."
+description: "Explain technical or specialist material in plain English for a capable adult with no background, keeping facts, rules and depth. Use for plain-English versions of specs, clauses, errors, reports or code behaviour. Not for rewriting the user's own writing; that is de-clever."
 ---
 
 # plain-english

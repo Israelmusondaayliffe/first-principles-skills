@@ -10,7 +10,7 @@
       "name": "first-principles",
       "source": "./",
       "description": "Eight small skills that make an agent reason from first principles, grade its evidence in five grades, and say the result plainly.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity"
     }
   ]
